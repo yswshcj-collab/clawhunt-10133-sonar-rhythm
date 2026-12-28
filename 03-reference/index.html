@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>深海声呐节拍 · 原创节奏音游</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <header>
+    <h1>深海声呐节拍</h1>
+    <p class="sub">三轨环形判定 · 长按滑条 · 声音全部代码合成，无音频文件</p>
+  </header>
+  <section id="hud" aria-label="状态">
+    <div>分数 <strong id="score">0</strong></div>
+    <div>连击 <strong id="combo">0</strong> <span id="mult">×1</span></div>
+    <div class="hpbox">血量 <span id="hpbar"><span id="hpfill"></span></span></div>
+  </section>
+  <canvas id="game" width="420" height="560" aria-label="游戏画布"></canvas>
+  <div id="judge" aria-live="polite"></div>
+  <section id="controls">
+    <button id="startBtn" type="button">开始</button>
+    <button id="pauseBtn" type="button" disabled>暂停</button>
+    <button id="restartBtn" type="button" disabled>重开</button>
+  </section>
+  <p class="keys">键盘 <kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> 对应左/中/右轨，长条音符按住不放；手机直接点按/按住轨道下半区。</p>
+  <section id="result" hidden>
+    <h2>结算</h2>
+    <p id="resultText"></p>
+  </section>
+</main>
+<script src="chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 16px 12px 32px;
+  background: radial-gradient(120% 90% at 50% 0%, #0b3550 0%, #04121f 55%, #01070d 100%);
+  color: #dff3ff; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+#wrap { max-width: 460px; margin: 0 auto; }
+h1 { margin: 0; font-size: 28px; letter-spacing: .12em; color: #9fe8ff; }
+.sub { margin: 6px 0 14px; color: #7fb6cc; font-size: 13px; }
+#hud { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 14px; margin-bottom: 10px; }
+#hud strong { color: #fff; font-variant-numeric: tabular-nums; }
+#mult { color: #ffd97a; }
+.hpbox { display: flex; align-items: center; gap: 6px; }
+#hpbar { display: inline-block; width: 110px; height: 10px; border: 1px solid #2b6b8a; border-radius: 5px; overflow: hidden; background: #06202f; }
+#hpfill { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #2ee6a8, #9fe8ff); transition: width .15s; }
+#game {
+  display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto;
+  background: linear-gradient(180deg, rgba(6,42,63,.65), rgba(2,16,27,.9));
+  border: 1px solid #1d5a7a; border-radius: 14px; touch-action: none;
+}
+#judge { min-height: 34px; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: .2em; padding-top: 6px; }
+#judge.perfect { color: #ffe97a; } #judge.great { color: #7affc4; }
+#judge.good { color: #9fd0ff; } #judge.miss { color: #ff8a8a; }
+#controls { display: flex; gap: 10px; justify-content: center; margin: 8px 0; }
+button {
+  padding: 10px 22px; font-size: 15px; border-radius: 999px; cursor: pointer;
+  border: 1px solid #2b8ab5; background: #0a3a56; color: #dff3ff;
+}
+button:disabled { opacity: .4; cursor: default; }
+button:not(:disabled):hover { background: #0e4d72; }
+.keys { text-align: center; color: #7fb6cc; font-size: 13px; }
+kbd { background: #0a3a56; border: 1px solid #2b6b8a; border-radius: 4px; padding: 1px 6px; }
+#result { text-align: center; border: 1px solid #1d5a7a; border-radius: 14px; padding: 14px; margin-top: 12px; background: rgba(6,42,63,.5); }
+#result h2 { margin: 0 0 8px; color: #9fe8ff; }
+@media (max-width: 400px) { h1 { font-size: 23px; } #hpbar { width: 80px; } }
